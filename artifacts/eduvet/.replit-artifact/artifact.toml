@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "EduVet University"
+version = "1.0.0"
+id = "artifacts/eduvet"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22939
+
+[services.development]
+run = "pnpm --filter @workspace/eduvet run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/eduvet", "run", "build" ]
+publicDir = "artifacts/eduvet/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22939"
+BASE_PATH = "/"

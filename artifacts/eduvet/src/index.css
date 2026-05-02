@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--white);
+  --color-foreground: var(--secondary);
+  --color-border: var(--neutral-border);
+  
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--white);
+  
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--white);
+  
+  --color-muted: var(--neutral);
+  --color-muted-foreground: var(--text-muted);
+
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Inter", sans-serif;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+}
+
+:root {
+  --primary: #641320;
+  --primary-dark: #4a0e18;
+  --primary-light: #FAE8EC;
+  --secondary: #111111;
+  --neutral: #f5f5f5;
+  --neutral-border: #e8e8e8;
+  --text-body: #111111;
+  --text-muted: #666666;
+  --accent: #F5C518;
+  --white: #FFFFFF;
+  --black: #111111;
+
+  --background: var(--white);
+  --foreground: var(--secondary);
+  --border: var(--neutral-border);
+}
+
+.dark {
+  --background: var(--secondary);
+  --foreground: var(--white);
+  --border: #444;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  a, button, [role="button"], input[type="submit"], input[type="button"] {
+    cursor: pointer;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans;
+  }
+}
+
+.section-padding {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.section-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 16px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+.section-label::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background-color: var(--primary);
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  border-radius: 4px;
+  padding: 14px 32px;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #f15a24;
+  border: 1.5px solid #f15a24;
+  border-radius: 4px;
+  padding: 12px 28px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-outline:hover {
+  background-color: #2d8e3e;
+  border-color: #2d8e3e;
+  color: var(--white);
+}
+
+.btn-outline-white {
+  background-color: transparent;
+  color: var(--white);
+  border: 1.5px solid var(--white);
+  border-radius: 4px;
+  padding: 14px 32px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-outline-white:hover {
+  background-color: var(--white);
+  color: var(--primary);
+}
+
+.h2-style {
+  font-family: 'Inter', sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--secondary);
+}
+
+.h2-style em, .h2-style i, .h2-style strong {
+  color: var(--primary);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.dark-section .h2-style {
+  color: var(--white);
+}
+
+.dark-section .h2-style em, .dark-section .h2-style i, .dark-section .h2-style strong {
+  color: var(--white);
+  font-style: normal;
+  font-weight: 700;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: fit-content;
+  animation: marquee 60s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}

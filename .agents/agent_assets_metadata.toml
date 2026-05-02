@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "2OxhZVcQxrk2j1sldoa2-"
+uri = "file://artifacts/eduvet/public/hero.png"
+type = "image"
+title = "Hero portrait woman with book"
+
+[[generated]]
+id = "mMpuEySEmPQoWtX5oNUma"
+uri = "file://artifacts/eduvet/public/founder1.png"
+type = "image"
+title = "Founder photo 1"
+
+[[generated]]
+id = "CyaCYye4sDLN4LpbXVCj0"
+uri = "file://artifacts/eduvet/public/founder2.png"
+type = "image"
+title = "Founder photo 2"
+
+[[generated]]
+id = "pRA4I8f0Wv9YblWngVj5t"
+uri = "file://artifacts/eduvet/public/founder3.png"
+type = "image"
+title = "Founder photo 3"
+
+[[generated]]
+id = "30AZGEdTcpPSGVOnLkqGd"
+uri = "file://artifacts/eduvet/public/gallery1.png"
+type = "image"
+title = "Gallery 1"
+
+[[generated]]
+id = "o00kGu7lhauT8fYYD3GIT"
+uri = "file://artifacts/eduvet/public/gallery2.png"
+type = "image"
+title = "Gallery 2"
+
+[[generated]]
+id = "-nhEEirCnBYN2C0lgdUyX"
+uri = "file://artifacts/eduvet/public/gallery3.png"
+type = "image"
+title = "Gallery 3"
+
+[[generated]]
+id = "pdbtzGP7iWhoFOECR1pcD"
+uri = "file://artifacts/eduvet/public/gallery4.png"
+type = "image"
+title = "Gallery 4"
+
+[[generated]]
+id = "ARVSUQPLpRnQdvtFRs3o4"
+uri = "file://artifacts/eduvet/public/video_bg.png"
+type = "image"
+title = "Video background"
+
+[[generated]]
+id = "TVarS-Wrj5twRE-4e1yuM"
+uri = "file://artifacts/eduvet/public/apply.png"
+type = "image"
+title = "Apply portrait"
